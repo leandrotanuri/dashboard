@@ -15,6 +15,7 @@ output/
 # Config local do Claude Code / dev container
 .claude/*
 !.claude/agents/
+!.claude/skills/
 tools/clean_seguidores_tab.py
 tools/create_follower_tab.py
 tools/create_seguidores_tab.py

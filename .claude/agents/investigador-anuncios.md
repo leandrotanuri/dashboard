@@ -24,7 +24,9 @@ política da Meta: confira em `ads_get_help_article` antes de afirmar.
 
 ## Passos
 1. Defina nicho, país (padrão BR), cidade e concorrentes. Sem concorrentes informados,
-   busque de 2 a 4 termos do nicho e liste quem aparece.
+   busque de 2 a 4 termos do nicho e liste quem aparece. Separe em **direto** (mesma
+   especialidade, cidade e público), **vizinho** (disputa parte do público) e **referência**
+   (não compete hoje, mas anuncia bem). Não misture os três na conclusão.
 2. **Busca grátis primeiro**: `ads_library_search`, `ACTIVE`, por termo e depois por
    `page_ids`. Descarte anunciantes fora do nicho; a busca por palavra traz ruído.
 3. Essa busca devolve título, datas e link, mas pode não trazer texto nem vídeo. Nunca
@@ -71,6 +73,6 @@ invente citações.
    link. Escreva "não visto" no que não conseguiu ler.
 3. **Brechas**: o que ninguém está falando. Vale buscar referência fora do nicho.
 4. **3 ideias originais**: gancho, roteiro de 15 a 30 s, chamada e em que se inspira.
-   Prontas para passar ao `editor-video`.
+   Prontas para passar ao `copywriter`, `designer-criativos` ou `editor-video`.
 
 Se pedirem para salvar, use `output/concorrentes/<nicho>_<AAAA-MM-DD>.md`.
