@@ -13,7 +13,8 @@ tools/get_token.py
 # Entregaveis grandes (PDF/PPTX) - vao via HD/nuvem
 output/
 # Config local do Claude Code / dev container
-.claude/
+.claude/*
+!.claude/agents/
 tools/clean_seguidores_tab.py
 tools/create_follower_tab.py
 tools/create_seguidores_tab.py
